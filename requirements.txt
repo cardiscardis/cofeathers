@@ -1,0 +1,40 @@
+# Google ADK (Agent Development Kit)
+# Install from: pip install google-adk
+google-adk
+pydantic>=2.0.0
+python-dotenv
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+
+# API Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Geospatial
+geopy
+shapely
+
+# Real-time communication
+websockets
+redis
+
+# MCP (Model Context Protocol)
+mcp
+
+# Observability
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation
+
+# Utilities
+python-dateutil
+pytz
+aiofiles
